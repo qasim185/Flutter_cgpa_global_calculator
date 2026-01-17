@@ -1,0 +1,30 @@
+
+
+OLder formula ( University of Swabi - KPK - Pakistan - Valid formula till 2024 )
+
+ double calculateNG(double percentage) {
+  if (percentage <= 49) return 0.00;
+  if (percentage <= 59) return 2.00;
+  if (percentage <= 69) return 2.5;
+  if (percentage <= 74) return 3.00;
+  if (percentage <= 79) return 3.33;
+  if (percentage <= 89) return 3.67;
+  if (percentage <= 100) return 4.00;
+  return 0; // Default case, if percentage > 100 or negative
+
+
+
+
+newwer formula ( University of Swabi - KPK - Pakistan from 2025 )
+
+
+double calculateNG(double percentage) {
+  if (percentage < 0 || percentage > 100) {
+    return 0.00;
+  } else if (percentage >= 90) {
+    return 4.00;
+  } else {
+    double grade = 2 + ((percentage - 50) * 5);
+    return double.parse(grade.toStringAsFixed(2));
+  }
+}

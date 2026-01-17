@@ -1,0 +1,19 @@
+**Setup Instructions**
+
+**Step 1: Define the Grading Formula**
+Determine your university’s grading formula based on its official grading system.
+Hint: Copy the grading logic from `calculator.dart` and paste it into an AI tool along with your university’s grading rules. 
+The AI will generate the correct formula in the same format for you to use.
+
+Note: If you do not plan to include ads, you may skip Steps 2 and 3.
+
+**Step 2: Configure Ads (Optional)**
+Ads are already integrated. To activate them, simply add your **Application Ad ID** to the following file:
+`android/app/src/main/AndroidManifest.xml`
+
+**Step 3: Place Ad Units (Optional)**
+Add all **Interstitial Ads** and **Banner Ads** within the semester files:
+`first_semester.dart` through `eight_sem.dart`
+
+**Step 4: Change Formula**
+You have to go through each semester to put your Formula there
