@@ -5,9 +5,9 @@ A highly customizable, cross-platform CGPA calculator built with Flutter. This a
 ## 📱 App Preview
 
 <p align="center">
-  <img src="Screenshot/4.png" width="280" alt="App Screen 1">
-  <img src="Screenshot/5.png" width="280" alt="App Screen 2">
-  <img src="Screenshot/6.png" width="280" alt="App Screen 3">
+  <img src="Screenshots/4.png" width="280" alt="App Screen 1">
+  <img src="Screenshots/5.png" width="280" alt="App Screen 2">
+  <img src="Screenshots/6.png" width="280" alt="App Screen 3">
 </p>
 
 ## ✨ Features
@@ -22,9 +22,9 @@ A highly customizable, cross-platform CGPA calculator built with Flutter. This a
 For developers looking to customize or contribute to this project:
 
 <p align="center">
-  <img src="Screenshot/1.png" width="280" alt="Dev Screen 1">
-  <img src="Screenshot/2.png" width="280" alt="Dev Screen 2">
-  <img src="Screenshot/3.png" width="280" alt="Dev Screen 3">
+  <img src="Screenshots/1.png" width="280" alt="Dev Screen 1">
+  <img src="Screenshots/2.png" width="280" alt="Dev Screen 2">
+  <img src="Screenshots/3.png" width="280" alt="Dev Screen 3">
 
 </p>
 
