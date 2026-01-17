@@ -25,9 +25,6 @@ For developers looking to customize or contribute to this project:
   <img src="Screenshot/1.png" width="280" alt="Dev Screen 1">
   <img src="Screenshot/2.png" width="280" alt="Dev Screen 2">
   <img src="Screenshot/3.png" width="280" alt="Dev Screen 3">
-  <img src="Screenshot/4.png" width="280" alt="App Screen 4">
-  <img src="Screenshot/5.png" width="280" alt="App Screen 5">
-  <img src="Screenshot/6.png" width="280" alt="App Screen 6">
 
 </p>
 
